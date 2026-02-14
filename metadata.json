@@ -1,0 +1,8 @@
+
+{
+  "name": "RakyatQuest AI",
+  "description": "An AI-powered community utility assistant for Malaysians that gamifies civic problem solving with actionable recommendations, real-time insights, and community impact tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
